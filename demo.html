@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // các thao tác với mảnh CRUD
+        let myArr = [ 1,2,3,4,5];
+        // thao tác đọc 
+        console.log(myArr);
+        for( let i = 0 , i < myArr.length , i++){
+            console.log(`phần tử có chỉ số ${i} có giá trị là ${myArr[I]}`);
+                       
+        }
+        for(let i in myArr){
+            console.log(` chỉ số của tất cả các phần tử lần lượt là ${i}`);       
+        }
+        for (let j of myArr){
+            console.log(` giá trị của phần tử là ${j}`);
+        }
+        // thêm phần tử 
+        // thêm vào cuói 
+        myArr.push(20);
+        //thêm vào đầu 
+        myArr.unshift(đầu);
+        myArr.splice(4 , 0 ,"đây là đài tiếng nói việt nam ")
+        console.log(myArr);
+        //thao tác xoá
+        // xoá ở cuối 
+        myArr.pop();        
+        // xoá ở đầu 
+        myArr.shift();
+        // xoá bất kì 
+        myArr.splice(4 , 1 ,"phần tử mới", 2 );
+        //làm mới 
+        myArr[1] = " phan tu moi "
+        // các phương thức khi làm việc với mảng
+        let myArr = [11,2,455,354,35];
+        // chỉ số của phần tử đầu tiên  thông qua giá trị 
+        let firstposition = myArr.indexOf(455)
+        //chỉ số của phần tử cuối   thông qua giá trị 
+        let lastposition = myArr.lastIndexOf(455)
+        // nối 2 phần tử lại với nhau 
+        myArr = myArr.concat([1 ,2 , 3 ]);
+        // chuyển mảng thành chuỗi 
+        let arrString = myArr.toLocaleString();
+        console.log(position)
+
+        myArr.map(function(elenment ,index) => element*2);
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let listBook = [];
+        let quantily = +promt("bạn muốn bao nhiêu cuốn ?");
+
+        if (quantily > 0 ){
+            for(let i = 0 ; i < quantily ; i++){ 
+            let tenSach = promt( "nhập tên cuốn sách thứ " + (i+1) + ":");
+        listBook.push(tenSach)
+
+        }
+        console.log("ket qua");
+        console.log("tong so sach duoc tra "+ listBook.length);
+        console.log("danh sach duọc tra :");
+
+        for (let i = 0 ; i < listBook.length ; i++){
+            console.log(i +1 +"." + listBook[i]);
+        } 
+    }else{
+       console.log(" vui long nhap mot so luong sach hop le ")
+    }
+    
+    </script>
+</body>
+</html>
